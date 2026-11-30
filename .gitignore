@@ -1,0 +1,30 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Frontend
+node_modules/
+dist/
+
+# Local databases
+*.db
+*.sqlite3
+
+# Runtime data
+logs/
+outputs/
+data/
+
+# Operating system
+.DS_Store
+
+# IDE
+.vscode/
+.idea/

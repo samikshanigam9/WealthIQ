@@ -21,13 +21,44 @@ export default function CostAnalytics({ cost, runId }) {
           <p>Measured expenditure and token consumption.</p>
         </div>
         {runId && (
-          <a
+          <button
             className="secondary-button"
-            href={api.costCsvUrl(runId)}
+            onClick={async () => {
+              try {
+                const token = sessionStorage.getItem(
+                  "wealthiq_access_token"
+                );
+
+                const response = await fetch(
+                  api.costCsvUrl(runId),
+                  {
+                    headers: token
+                      ? { Authorization: `Bearer ${token}` }
+                      : {},
+                  }
+                );
+
+                if (!response.ok) {
+                  throw new Error("CSV export failed.");
+                }
+
+                const blob = await response.blob();
+                const url = URL.createObjectURL(blob);
+                const link = document.createElement("a");
+
+                link.href = url;
+                link.download = `wealthiq-run-${runId}-cost.csv`;
+                link.click();
+
+                URL.revokeObjectURL(url);
+              } catch (error) {
+                alert(error.message);
+              }
+            }}
           >
             <Download size={16} />
             Export CSV
-          </a>
+          </button>
         )}
       </div>
 

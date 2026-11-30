@@ -42,6 +42,9 @@ app = FastAPI(
 )
 
 
+from backend.security.auth import AccessProtectionMiddleware
+app.add_middleware(AccessProtectionMiddleware)
+
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[

@@ -7,6 +7,13 @@ async function request(path, options = {}) {
     ...options,
     headers: {
       "Content-Type": "application/json",
+      ...(sessionStorage.getItem("wealthiq_access_token")
+        ? {
+            Authorization: `Bearer ${sessionStorage.getItem(
+              "wealthiq_access_token"
+            )}`,
+          }
+        : {}),
       ...(options.headers || {}),
     },
   });

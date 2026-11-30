@@ -73,7 +73,18 @@ def verify_evidence(
         result["reason"] = "Claim value is missing"
         return result
 
-    if normalize_text(str(value)) not in normalize_text(quote):
+    currency_supported = (
+        field == "currency"
+        and str(value).upper() == "INR"
+        and (
+            "₹" in quote
+            or "inr" in quote.lower()
+            or "rs." in quote.lower()
+            or "rupees" in quote.lower()
+        )
+    )
+
+    if not currency_supported and normalize_text(str(value)) not in normalize_text(quote):
 
         result["reason"] = "Claim value not found in quote"
         return result

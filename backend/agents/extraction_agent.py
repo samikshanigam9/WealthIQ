@@ -70,8 +70,20 @@ def validate_record(
         if value is None:
             continue
 
-        if normalize_text(str(value)) not in normalize_text(quote):
-            continue
+        currency_supported = (
+            field == "currency"
+            and str(value).upper() == "INR"
+            and (
+                "₹" in quote
+                or "inr" in quote.lower()
+                or "rs." in quote.lower()
+                or "rupees" in quote.lower()
+            )
+        )
+
+        if not currency_supported:
+            if normalize_text(str(value)) not in normalize_text(quote):
+                continue
 
         supported_fields.add(field)
 

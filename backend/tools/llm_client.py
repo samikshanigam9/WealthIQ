@@ -1,3 +1,5 @@
+from backend.services.live_guard import authorize_operation
+
 import json
 import time
 
@@ -36,6 +38,8 @@ class LLMClient:
     ) -> dict:
 
         start_time = time.perf_counter()
+
+        authorize_operation("llm")
 
         response = self.client.chat.completions.create(
             model=self.model,

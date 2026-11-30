@@ -10,7 +10,7 @@ from backend.config import settings
 from backend.database.models import CacheEntry
 
 
-CACHE_VERSION = "wealthiq-pipeline-v1"
+CACHE_VERSION = "wealthiq-pipeline-v2"
 
 
 def utc_now():

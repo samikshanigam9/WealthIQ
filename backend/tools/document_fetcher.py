@@ -17,7 +17,11 @@ APPROVED_HOSTS = {
     "sebi.gov.in",
     "nseindia.com",
     "nsearchives.nseindia.com",
-    "bseindia.com"
+    "bseindia.com",
+    "granulesindia.com",
+    "pvrinox.com",
+    "economictimes.indiatimes.com",
+    "moneycontrol.com"
 }
 
 

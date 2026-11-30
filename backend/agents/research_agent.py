@@ -1,3 +1,5 @@
+from sqlalchemy import select
+from backend.database.models import Source
 import time
 
 from sqlalchemy.orm import Session
@@ -25,7 +27,18 @@ class ResearchAgent:
 
         start_time = time.perf_counter()
 
-        discovered_sources = []
+        discovered_sources = [
+            {
+                "url": source.url,
+                "title": source.title,
+                "search_score": 10
+            }
+            for source in self.db.scalars(
+                select(Source).where(
+                    Source.event_id == event.id
+                )
+            ).all()
+        ]
         processed_sources = []
         warnings = []
 

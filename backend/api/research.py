@@ -101,13 +101,25 @@ def execute_research_run(
             detail="Research run is not pending"
         )
 
-    raise HTTPException(
-        status_code=503,
-        detail=(
-            "Live execution is disabled until "
-            "API budget enforcement is implemented"
+    from backend.config import settings
+
+    if not settings.LIVE_RESEARCH_ENABLED:
+        raise HTTPException(
+            status_code=503,
+            detail=(
+                "Live execution is disabled until "
+                "API budget enforcement is implemented"
+            )
         )
-    )
+
+    from backend.orchestration.live_execution import execute_live
+
+    try:
+        return execute_live(db, run_id)
+    except ValueError as error:
+        raise HTTPException(status_code=409, detail=str(error))
+    except RuntimeError as error:
+        raise HTTPException(status_code=503, detail=str(error))
 
 
 @router.get("/runs/{run_id}/results")

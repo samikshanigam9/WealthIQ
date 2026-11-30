@@ -1,3 +1,5 @@
+from backend.services.live_guard import authorize_operation
+
 import httpx
 
 from backend.config import settings
@@ -32,6 +34,8 @@ def search_web(
         "Content-Type": "application/json"
     }
 
+    authorize_operation("search")
+
     with httpx.Client(
         timeout=settings.REQUEST_TIMEOUT_SECONDS
     ) as client:
@@ -58,43 +62,46 @@ def search_web(
     ]
 
 
+
 def build_event_queries(
     company_name: str,
     event_type: str,
     event_name: str
 ) -> list[str]:
 
-    queries = [
-        f"{company_name} {event_name} official announcement"
-    ]
-
     if event_type == "ipo":
-
-        queries.extend([
-            f"{company_name} IPO RHP selling shareholders OFS",
-            f"{company_name} IPO prospectus site:sebi.gov.in",
-            f"{company_name} IPO final offer price"
-        ])
-
-    elif event_type == "acquisition":
-
-        queries.extend([
-            f"{company_name} acquisition official consideration",
-            f"{company_name} acquisition shareholder payout filing"
-        ])
+        topics = [
+            "final prospectus selling shareholders OFS",
+            "final offer price offer for sale",
+            "IPO allotment listing",
+            "SEBI final prospectus"
+        ]
 
     elif event_type == "buyback":
+        topics = [
+            "post buyback public announcement",
+            "promoter shares accepted buyback",
+            "Regulation 29 disclosure shares sold buyback",
+            "buyback letter of offer settlement payment"
+        ]
 
-        queries.extend([
-            f"{company_name} buyback letter of offer",
-            f"{company_name} buyback acceptance exchange filing"
-        ])
+    elif event_type == "secondary_sale":
+        topics = [
+            "promoter share sale Regulation 29 disclosure",
+            "promoter block deal shares sold consideration",
+            "promoter stake sale exchange filing",
+            "promoter share sale transaction completion"
+        ]
 
     else:
+        topics = [
+            "official transaction disclosure",
+            "individual shareholder consideration",
+            "transaction completion payment",
+            "exchange filing"
+        ]
 
-        queries.extend([
-            f"{company_name} {event_name} exchange filing",
-            f"{company_name} {event_name} transaction consideration"
-        ])
-
-    return list(dict.fromkeys(queries))
+    return [
+        f"{company_name} {event_name} {topic}"
+        for topic in topics
+    ]

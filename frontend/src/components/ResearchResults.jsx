@@ -31,7 +31,9 @@ function SafeSourceLink({ url }) {
 }
 
 export default function ResearchResults({ results }) {
-  const records = results?.ranked_records || [];
+  const records = Array.isArray(results?.ranked_records)
+    ? results.ranked_records
+    : [];
 
   return (
     <section className="panel">
@@ -115,7 +117,7 @@ export default function ResearchResults({ results }) {
               <details>
                 <summary>Evidence and source references</summary>
 
-                {(verification.evidence || []).map(
+                {(Array.isArray(verification.evidence) ? verification.evidence : []).map(
                   (evidence, evidenceIndex) => (
                     <div
                       className="evidence-item"

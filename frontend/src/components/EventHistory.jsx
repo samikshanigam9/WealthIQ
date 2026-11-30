@@ -34,7 +34,7 @@ export default function EventHistory({
               </tr>
             </thead>
             <tbody>
-              {events.map((event) => (
+              {(Array.isArray(events) ? events : []).map((event) => (
                 <tr
                   key={event.id}
                   className={selectedId === event.id ? "selected-row" : ""}

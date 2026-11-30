@@ -50,6 +50,10 @@ export default function App() {
 
   async function refreshEvents() {
     const data = await api.getEvents();
+    if (!Array.isArray(data)) {
+      throw new Error("Unexpected events response from backend.");
+    }
+
     setEvents(data);
   }
 
@@ -107,6 +111,10 @@ export default function App() {
 
     try {
       const eventRuns = await api.getRuns(event.id);
+
+      if (!Array.isArray(eventRuns)) {
+        throw new Error("Unexpected research runs response.");
+      }
 
       setRuns(eventRuns);
 

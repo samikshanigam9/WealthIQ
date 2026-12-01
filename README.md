@@ -1,13 +1,20 @@
-# WealthIQ
+# WealthIQ — Agentic Financial Intelligence
 
-An agentic financial intelligence prototype built
-for the Klypup Forward Deployed Engineer assignment.
+**Turning public financial disclosures into actionable, evidence-backed intelligence.**
 
-## Objective
+WealthIQ is an AI-powered financial research platform designed to help wealth management professionals identify potential liquidity events, investigate financial transactions, and generate structured research insights.
 
-Identify potential wealth-management prospects
-from public Indian financial transaction disclosures,
-with supporting evidence and explicit uncertainty.
+By combining specialised AI agents, deterministic financial calculations, documentary evidence matching, and research prioritisation, WealthIQ transforms unstructured financial disclosures into transparent research.
+
+## Core Capabilities
+
+- Agent-driven financial event research
+- Public document discovery and extraction
+- Financial transaction analysis
+- Evidence-backed candidate ranking
+- Automated Relationship Manager briefs
+- Cost monitoring and research caching
+- Cloud-based research workspace
 
 ## Technology
 

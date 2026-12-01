@@ -1,0 +1,136 @@
+{
+  "event": {
+    "company_name": "PVR INOX Limited",
+    "event_name": "PVR INOX September 2026 Share Buyback",
+    "event_type": "buyback",
+    "event_date": "2026-09-28",
+    "source_url": null,
+    "description": "Identify individual promoters or shareholders whose shares were accepted in the completed buyback. Calculate gross consideration from accepted shares and buyback price. Exclude institutional shareholders.",
+    "id": 3,
+    "status": "unknown"
+  },
+  "research": {
+    "run_id": 6,
+    "event_id": 3,
+    "status": "failed",
+    "current_stage": "awaiting_manual_review",
+    "cache_hit": false,
+    "started_at": "2026-11-30T15:00:12",
+    "completed_at": "2026-11-30T15:00:40",
+    "runtime_seconds": 27.919,
+    "result": {
+      "event": {
+        "event_id": 3,
+        "event_name": "PVR INOX September 2026 Share Buyback",
+        "event_type": "buyback",
+        "company_name": "PVR INOX Limited"
+      },
+      "ranking": {
+        "agent": "ranking_agent",
+        "ranking_basis": "research_evidence_quality",
+        "total_records": 0,
+        "ranked_records": [],
+        "requires_manual_review": true
+      },
+      "records": [],
+      "sources": [
+        {
+          "url": "https://nsearchives.nseindia.com/corporate/PVRINOXLTD_28092026165903_PVRINOXPostOfferPublicAnnouncement28092026.pdf?utm_source=chatgpt.com",
+          "title": "User-provided source",
+          "source_id": 4,
+          "source_type": "regulatory_filing"
+        },
+        {
+          "url": "https://nsearchives.nseindia.com/corporate/PVRINOXLTD_07092026210319_PVRINOXLOF07092026.pdf",
+          "title": "https://nsearchives.nseindia.com/corporate/PVRINOXLTD_07092026210319_PVRINOXLOF07092026.pdf",
+          "source_id": 5,
+          "source_type": "regulatory_filing"
+        },
+        {
+          "url": "https://www.sebi.gov.in/sebi_data/commondocs/sep-2026/PVR%20Inox%20Limited%20-%20LOF_p.pdf",
+          "title": "https://www.sebi.gov.in/sebi_data/commondocs/sep-2026/PVR%20Inox%20Limited%20-%20LOF_p.pdf",
+          "source_id": 6,
+          "source_type": "regulatory_filing"
+        }
+      ],
+      "warnings": [
+        {
+          "url": "https://www.instagram.com/p/Dd1FUJhDf8b",
+          "stage": "document_fetch",
+          "error_type": "ValueError"
+        },
+        {
+          "url": "https://www.tijorialerts.com/company-updates/pvr-inox-approves-300-crore-buyback-at-1450-per-share-156228",
+          "stage": "document_fetch",
+          "error_type": "ValueError"
+        },
+        {
+          "url": "https://www.multibagg.ai/market-pulse/articles/pvr-inox-buyback-2026-details-cmtrg0q7700012oqwf3nzzt2u",
+          "stage": "document_fetch",
+          "error_type": "ValueError"
+        },
+        {
+          "url": "https://www.kalkine.co.in/article/announcements/pvr-inox-nsepvrinox-what-does-the-buyback-letter-of-offer-dispatch-mean-for-shareholders",
+          "stage": "document_fetch",
+          "error_type": "ValueError"
+        },
+        {
+          "url": "https://ticker.finology.in/discover/market-update/pvr-inox-buyback-2026",
+          "stage": "document_fetch",
+          "error_type": "ValueError"
+        },
+        {
+          "url": "https://www.stockssena.com/research/pvr-inox-completes-share-buyback-dividend-and-record-date-fy27-051026",
+          "stage": "document_fetch",
+          "error_type": "ValueError"
+        },
+        {
+          "url": "https://indianstockalerts.com/news/pvrinox-the-exchange-has-received-the-disclosure-under-reg-31705",
+          "stage": "document_fetch",
+          "error_type": "ValueError"
+        },
+        "No individual transactions or specific named persons with completed share sales were found in the provided document."
+      ],
+      "budget_scope": "Free-tier monetary pricing and per-run call limits",
+      "verification": {
+        "agent": "verification_agent",
+        "flags": [],
+        "status": "unverified",
+        "results": [],
+        "conflicts": [],
+        "records_checked": 0,
+        "identity_matches": [],
+        "requires_manual_review": true
+      },
+      "budget_enforced": true,
+      "execution_limits": {
+        "llm_calls": 6,
+        "spent_usd": "0",
+        "budget_usd": "2.0",
+        "pricing_mode": "confirmed_free_tier",
+        "reserved_usd": "0",
+        "search_calls": 4,
+        "remaining_usd": "2.0",
+        "within_budget": true
+      },
+      "financial_results": [],
+      "follow_up_queries": [],
+      "missing_information": [],
+      "verification_status": "unverified",
+      "calculation_warnings": []
+    },
+    "error_message": "No supported candidate records extracted"
+  },
+  "cost": {
+    "run_id": 6,
+    "event_id": 3,
+    "status": "failed",
+    "total_input_tokens": 10976,
+    "total_output_tokens": 162,
+    "logged_cost_usd": "0E-8",
+    "runtime_seconds": "27.919",
+    "cache_hit": false,
+    "operation_count": 7,
+    "cost_scope": "Logged operations only"
+  }
+}

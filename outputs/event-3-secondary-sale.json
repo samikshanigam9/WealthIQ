@@ -1,0 +1,108 @@
+{
+  "event": {
+    "company_name": "Granules India Limited",
+    "event_name": "Granules India Promoter Stake Sale September 2026",
+    "event_type": "secondary_sale",
+    "event_date": "2026-09-11",
+    "source_url": null,
+    "description": "Research the completed promoter stake sale through block deals and open-market transactions. Identify documented transaction consideration, settlement timing and supporting exchange disclosures.",
+    "id": 4,
+    "status": "unknown"
+  },
+  "research": {
+    "run_id": 7,
+    "event_id": 4,
+    "status": "failed",
+    "current_stage": "source_discovery",
+    "cache_hit": false,
+    "started_at": "2026-11-30T15:00:40",
+    "completed_at": "2026-11-30T15:00:53",
+    "runtime_seconds": 12.995,
+    "result": {
+      "event": {
+        "event_id": 4,
+        "event_name": "Granules India Promoter Stake Sale September 2026",
+        "event_type": "secondary_sale",
+        "company_name": "Granules India Limited"
+      },
+      "records": [],
+      "warnings": [
+        {
+          "url": "https://www.stockssena.com/research/granules-india-shares-sold-by-promoter-filing-update-fy27-110926",
+          "stage": "document_fetch",
+          "error_type": "ValueError"
+        },
+        {
+          "url": "https://scanx.trade/stock-market-news/companies/granules-india-promoter-sells-1-72-crore-shares-block-deal/50739581",
+          "stage": "document_fetch",
+          "error_type": "ValueError"
+        },
+        {
+          "url": "https://app.dealroom.co/news/note/granules-india-promoter-sells-7-stake-for-160m",
+          "stage": "document_fetch",
+          "error_type": "ValueError"
+        },
+        {
+          "url": "https://scanx.trade/stock-market-news/companies/granules-india-promoter-sells-1-72-crore-shares-block-deal/54368268",
+          "stage": "document_fetch",
+          "error_type": "ValueError"
+        },
+        {
+          "url": "https://scanx.trade/stock-market-news/companies/granules-india-promoter-group-stake-rises-37-39-warrant-conversion/54371264",
+          "stage": "document_fetch",
+          "error_type": "ValueError"
+        },
+        {
+          "url": "https://www.investywise.com/granules-india-limited-shareholding-disclosure",
+          "stage": "document_fetch",
+          "error_type": "ValueError"
+        },
+        {
+          "url": "https://www.multibagg.ai/market-pulse/articles/granules-india-promoter-share-sale-cmvm04r3r000431lvi619dnjb",
+          "stage": "document_fetch",
+          "error_type": "ValueError"
+        },
+        {
+          "url": "https://dealroom.co/news/151934-granules-india-promoter-sells-7-stake-for-160m",
+          "stage": "document_fetch",
+          "error_type": "ValueError"
+        },
+        {
+          "url": "https://alfafinder.com/filings/granules-india",
+          "stage": "document_fetch",
+          "error_type": "ValueError"
+        },
+        {
+          "url": "https://www.businessworld.in/article/granules-india-promoter-chigurupati-sells-1-72-cr-shares-cuts-stake-to-24-06-623343",
+          "stage": "document_fetch",
+          "error_type": "ValueError"
+        }
+      ],
+      "budget_scope": "Free-tier monetary pricing and per-run call limits",
+      "budget_enforced": true,
+      "execution_limits": {
+        "llm_calls": 0,
+        "spent_usd": "0",
+        "budget_usd": "2.0",
+        "pricing_mode": "confirmed_free_tier",
+        "reserved_usd": "0",
+        "search_calls": 4,
+        "remaining_usd": "2.0",
+        "within_budget": true
+      }
+    },
+    "error_message": "No usable public documents found"
+  },
+  "cost": {
+    "run_id": 7,
+    "event_id": 4,
+    "status": "failed",
+    "total_input_tokens": 0,
+    "total_output_tokens": 0,
+    "logged_cost_usd": "0E-8",
+    "runtime_seconds": "12.995",
+    "cache_hit": false,
+    "operation_count": 1,
+    "cost_scope": "Logged operations only"
+  }
+}

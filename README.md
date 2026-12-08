@@ -1,30 +1,71 @@
-# WealthIQ — Agentic Financial Intelligence
+<div align="center">
 
-**Turning public financial disclosures into actionable, evidence-backed intelligence.**
+# ◈ WealthIQ
+### Agentic Financial Intelligence
 
-WealthIQ is an AI-powered financial research platform designed to help wealth management professionals identify potential liquidity events, investigate financial transactions, and generate structured research insights.
+**From public disclosures to evidence-backed financial research.**
 
-By combining specialised AI agents, deterministic financial calculations, documentary evidence matching, and research prioritisation, WealthIQ transforms unstructured financial disclosures into transparent research.
+![Python](https://img.shields.io/badge/Python-3.11-173D4F?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-087F70?style=flat-square&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-Dashboard-173D4F?style=flat-square&logo=react) ![MySQL](https://img.shields.io/badge/MySQL-Persistence-C8A66A?style=flat-square&logo=mysql&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-Research-087F70?style=flat-square)
 
-## Core Capabilities
+[![Open workspace](https://img.shields.io/badge/Explore-WealthIQ%20Workspace-087F70?style=for-the-badge&logo=vercel&logoColor=white)](https://wealth-iq-roan.vercel.app/)
 
-- Agent-driven financial event research
-- Public document discovery and extraction
-- Financial transaction analysis
-- Evidence-backed candidate ranking
-- Automated Relationship Manager briefs
-- Cost monitoring and research caching
-- Cloud-based research workspace
+[Research workflow](#research-experience) · [Architecture](docs/architecture.md) · [Engineering decisions](docs/decision-log.md) · [Limitations](docs/whats-broken.md)
+
+*Research prototype · Reviewer token required · Not investment advice*
+
+</div>
+
+## The idea
+
+Financial disclosures contain valuable information, but finding and validating it takes time. WealthIQ explores how specialized AI stages and deterministic calculations can turn public financial documents into structured, auditable research for relationship managers.
+
+## Research experience
+
+| Stage | What WealthIQ does |
+|---|---|
+| 01 · Discover | Create a financial event and identify relevant public documents with Tavily |
+| 02 · Extract | Use Gemini to extract candidate claims and supporting quotations |
+| 03 · Investigate | Propose follow-up queries where evidence is incomplete |
+| 04 · Calculate | Use deterministic Python arithmetic rather than trusting LLM-generated numbers |
+| 05 · Verify | Match claims with evidence and preserve uncertainty |
+| 06 · Prioritize | Rank supported candidates, produce research briefs and export CSV |
+| 07 · Monitor | Track research cost, runtime and cached results |
+
+## System at a glance
+
+```mermaid
+flowchart LR
+ A[React workspace] --> B[FastAPI]
+ B --> C[Research orchestrator]
+ C --> D[Search and extraction]
+ D --> E[Calculation and verification]
+ E --> F[Ranking and briefs]
+ F --> G[(MySQL)]
+ G --> B
+ C --> H[Cost and runtime logging]
+ H --> G
+```
+
+[Explore the full architecture and agent contracts](docs/architecture.md).
+
+## Application access
+
+**[Open WealthIQ](https://wealth-iq-roan.vercel.app/)** — documented Vercel deployment. Access requires a separately shared reviewer token. Live backend functionality has not been independently verified here. Do not publish the token or API credentials.
+
+## Engineering evidence
+
+| Artifact | Explore |
+|---|---|
+| Backend | [FastAPI source](backend/main.py) |
+| Frontend | [React workspace](frontend/) |
+| Architecture | [System design](docs/architecture.md) |
+| Trade-offs | [Decision log](docs/decision-log.md) |
+| Evaluation | [Research outputs](outputs/) |
+| Known gaps | [What's broken](docs/whats-broken.md) |
 
 ## Technology
 
-- Python 3.11
-- FastAPI
-- SQLAlchemy and MySQL
-- Gemini through an OpenAI-compatible API
-- Tavily Search
-- React and Vite
-- Docker, Railway and Vercel
+Python 3.11 · FastAPI · SQLAlchemy · MySQL · Gemini via OpenAI-compatible API · Tavily · React · Vite · Docker · Railway · Vercel
 
 ## Local setup
 

@@ -23,55 +23,71 @@ Original demonstration; Google Drive access permissions may apply.
 
 ## Application showcase
 
-A guided tour of the actual WealthIQ interface. Screenshot files are prepared for upload; the gallery links become available once the media commit is pushed.
+A guided tour of the actual WealthIQ interface. Eight screenshots from the actual application, arranged in the order of the research workflow.
 
 ### 01 · Workspace access
 
 Token-protected entry for authorized reviewers.
 
-[View screenshot](screenshots/01-login-access-gate.png)
+<p align="center">
+  <img src="screenshots/01-login-access-gate.png" width="900" alt="login access gate">
+</p>
 
 ### 02 · Overview dashboard
 
 Registered events, selected research runs, budget target and workflow overview.
 
-[View screenshot](screenshots/02-overview-dashboard.png)
+<p align="center">
+  <img src="screenshots/02-overview-dashboard.png" width="900" alt="overview dashboard">
+</p>
 
 ### 03 · Event intake
 
 Enter company, event type, name, optional date, source URL and context.
 
-[View screenshot](screenshots/03-event-research.png)
+<p align="center">
+  <img src="screenshots/03-event-research.png" width="900" alt="event research">
+</p>
 
 ### 04 · Research workflow
 
 Seven stages displayed before execution; pending is not a successful result.
 
-[View screenshot](screenshots/04-research-workflow.png)
+<p align="center">
+  <img src="screenshots/04-research-workflow.png" width="900" alt="research workflow">
+</p>
 
 ### 05 · Research history
 
 Previously registered events and their recorded status.
 
-[View screenshot](screenshots/05-research-history.png)
+<p align="center">
+  <img src="screenshots/05-research-history.png" width="900" alt="research history">
+</p>
 
 ### 06 · Evidence review
 
 A review-required record with unknown consideration and liquidity status; identifying text redacted.
 
-[View screenshot](screenshots/06-evidence-review.png)
+<p align="center">
+  <img src="screenshots/06-evidence-review.png" width="900" alt="evidence review">
+</p>
 
 ### 07 · Cost analytics
 
 One observed run: 7,594 input tokens, 316 output tokens, 45.659 seconds and five logged operations; zero logged API cost is not a total-cost guarantee.
 
-[View screenshot](screenshots/07-cost-analytics.png)
+<p align="center">
+  <img src="screenshots/07-cost-analytics.png" width="900" alt="cost analytics">
+</p>
 
 ### 08 · System connectivity
 
 The captured UI reports FastAPI and MySQL connected; endpoint redacted.
 
-[View screenshot](screenshots/08-system-settings.png)
+<p align="center">
+  <img src="screenshots/08-system-settings.png" width="900" alt="system settings">
+</p>
 
 ## The idea
 

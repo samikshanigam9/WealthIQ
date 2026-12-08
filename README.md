@@ -15,6 +15,64 @@
 
 </div>
 
+## 🎬 Product walkthrough
+
+[![Watch demo](https://img.shields.io/badge/Watch-Product%20Demonstration-C8A66A?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1WZyImydM9R4ud5hNGqJgYypb9PC8eyuR/view?usp=sharing)
+
+Original demonstration; Google Drive access permissions may apply.
+
+## Application showcase
+
+A guided tour of the actual WealthIQ interface. Screenshot files are prepared for upload; the gallery links become available once the media commit is pushed.
+
+### 01 · Workspace access
+
+Token-protected entry for authorized reviewers.
+
+[View screenshot](screenshots/01-login-access-gate.png)
+
+### 02 · Overview dashboard
+
+Registered events, selected research runs, budget target and workflow overview.
+
+[View screenshot](screenshots/02-overview-dashboard.png)
+
+### 03 · Event intake
+
+Enter company, event type, name, optional date, source URL and context.
+
+[View screenshot](screenshots/03-event-research.png)
+
+### 04 · Research workflow
+
+Seven stages displayed before execution; pending is not a successful result.
+
+[View screenshot](screenshots/04-research-workflow.png)
+
+### 05 · Research history
+
+Previously registered events and their recorded status.
+
+[View screenshot](screenshots/05-research-history.png)
+
+### 06 · Evidence review
+
+A review-required record with unknown consideration and liquidity status; identifying text redacted.
+
+[View screenshot](screenshots/06-evidence-review.png)
+
+### 07 · Cost analytics
+
+One observed run: 7,594 input tokens, 316 output tokens, 45.659 seconds and five logged operations; zero logged API cost is not a total-cost guarantee.
+
+[View screenshot](screenshots/07-cost-analytics.png)
+
+### 08 · System connectivity
+
+The captured UI reports FastAPI and MySQL connected; endpoint redacted.
+
+[View screenshot](screenshots/08-system-settings.png)
+
 ## The idea
 
 Financial disclosures contain valuable information, but finding and validating it takes time. WealthIQ explores how specialized AI stages and deterministic calculations can turn public financial documents into structured, auditable research for relationship managers.
